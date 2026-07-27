@@ -4,7 +4,7 @@ import { CompoundMenuNode, MenuModelRegistry, MenuNode, MutableCompoundMenuNode 
 import { MAIN_MENU_BAR } from '@theia/core/lib/common/menu/menu-types';
 
 /**
- * AKARI Video shell — S17 メニューバー消し込み。
+ * RINA VIDEO shell — S17 メニューバー消し込み。
  *
  * PoC 実測（非公開の内部 PoC レポート §2-① で管理。本リポには置かない方針）: クリーン起動で
  * File / Edit / Selection / View / Go / Run / Terminal / Help の8メニューが
@@ -23,7 +23,7 @@ import { MAIN_MENU_BAR } from '@theia/core/lib/common/menu/menu-types';
  *   onStart 内で MenuModelRegistry のツリーを剪定すれば、実際に描画される
  *   ネイティブメニューには反映済みの状態が渡る。
  *
- * 方針: 残すのは最小（AKARI Video の macOS 標準アプリメニュー〔Theia/Electron
+ * 方針: 残すのは最小（RINA VIDEO の macOS 標準アプリメニュー〔Theia/Electron
  * が自動生成・MenuModelRegistry の管轄外〕+ File + Edit + Help）。Edit は
  * Electron がネイティブ role に変換する標準 command id だけに絞る。File 配下は
  * 「必須項目」判定が曖昧な項目が多い（New Text File 等、通常モードのユーザーが

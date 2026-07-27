@@ -46,7 +46,7 @@ export const TOGGLE_AKARI_DEVELOPER_MODE: Command = {
     label: '開発者モードを切り替える'
 };
 const PROJECT_CONSENT_MESSAGE =
-    'このフォルダを AKARI Video プロジェクトとして使いますか？' +
+    'このフォルダを RINA VIDEO プロジェクトとして使いますか？' +
     '（フォルダ構成の作成と、作業の節目の記録を始めます）';
 const PROJECT_CONSENT_ACTION_USE = '使う';
 const PROJECT_CONSENT_ACTION_OPEN_ONLY = '開くだけ';

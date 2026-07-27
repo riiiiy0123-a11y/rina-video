@@ -2,7 +2,7 @@ import { injectable } from '@theia/core/shared/inversify';
 import { FrontendApplication } from '@theia/core/lib/browser';
 
 /**
- * AKARI Video shell — S18(a) 起動フェイルセーフ。
+ * RINA VIDEO shell — S18(a) 起動フェイルセーフ。
  *
  * PoC 実機確認（契約 §5-bis S18）で判明した不具合: 壊れた保存レイアウト
  * ファイルを読み込むと、Theia core の `restoreLayout()`（内部で try/catch は

@@ -1,7 +1,7 @@
 {
   "name": "akari-annotations",
   "version": "0.0.1",
-  "description": "AKARI Video — review.json annotations (QA loop) + read-only timeline strip.",
+  "description": "RINA VIDEO — review.json annotations (QA loop) + read-only timeline strip.",
   "private": true,
   "main": "lib/browser/akari-annotations-frontend-module.js",
   "theiaExtensions": [

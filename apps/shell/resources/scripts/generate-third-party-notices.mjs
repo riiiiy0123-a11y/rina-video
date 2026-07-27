@@ -246,7 +246,7 @@ const header = [
   'THIRD-PARTY SOFTWARE NOTICES AND INFORMATION',
   '============================================',
   '',
-  `This file accompanies ${rootPackageJson.name ?? 'AKARI Video'} ${rootPackageJson.version ?? ''}`.trimEnd() + '.',
+  `This file accompanies ${rootPackageJson.name ?? 'RINA VIDEO'} ${rootPackageJson.version ?? ''}`.trimEnd() + '.',
   'It lists the third-party software contained in this distribution together',
   'with their license notices. Sections are separated by "%% <package> — <license>".',
   '',

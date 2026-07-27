@@ -1,7 +1,7 @@
 {
   "name": "akari-partner",
   "version": "0.0.1",
-  "description": "AKARI Video shell — akari-partner extension (Wave 0 skeleton).",
+  "description": "RINA VIDEO shell — akari-partner extension (Wave 0 skeleton).",
   "private": true,
   "main": "lib/browser/akari-partner-frontend-module.js",
   "theiaExtensions": [

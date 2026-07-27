@@ -1088,7 +1088,7 @@ export class AkariHomeWidget extends ReactWidget {
                 </div>
                 <h2 style={homeFlowStyles.gateHeading}>AI パートナーとつないで始めましょう</h2>
                 <p style={homeFlowStyles.gateLead}>
-                    AKARI Video は、AI と話しながら動画を仕上げるエディタです。すべての操作がパートナー経由で動くため、最初にこれだけ済ませてください。
+                    RINA VIDEO は、AI と話しながら動画を仕上げるエディタです。すべての操作がパートナー経由で動くため、最初にこれだけ済ませてください。
                 </p>
                 <button
                     type='button'

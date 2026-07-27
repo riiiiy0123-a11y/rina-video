@@ -585,7 +585,7 @@ export class AkariProjectServiceImpl implements AkariProjectService {
             return;
         }
         await this.runGit(root, [
-            '-c', 'user.name=AKARI Video',
+            '-c', 'user.name=RINA VIDEO',
             '-c', 'user.email=local@akari.video',
             'commit', '-m', message
         ]);
@@ -999,7 +999,7 @@ const PROJECT_GITIGNORE = [
     ''
 ].join('\n');
 const FALLBACK_CLAUDE_GUIDANCE = [
-    '# AKARI Video プロジェクト',
+    '# RINA VIDEO プロジェクト',
     '',
     '- `assets/` は元動画と音声を置く素材の場所です。原本は書き換えたり削除したりしません。',
     '- `planning/` は企画やレポート、`exports/` は完成した動画を置く場所です。',
@@ -1012,7 +1012,7 @@ const FALLBACK_CLAUDE_GUIDANCE = [
     ''
 ].join('\n');
 const FALLBACK_AGENT_GUIDANCE = [
-    '# AKARI Video プロジェクトの進め方',
+    '# RINA VIDEO プロジェクトの進め方',
     '',
     '`assets/` の原本を保ち、成果物は `planning/` と `exports/`、分析結果と節目の記録は `.akari/` に置く。',
     '節目の記録は `.akari/events/` に 1 件ずつ追加し、すでにある記録は変更しない。',

@@ -1,7 +1,7 @@
 {
   "name": "akari-theme",
   "version": "0.0.1",
-  "description": "AKARI Video shell — custom dark theme (LP black/orange tokens), Theia default blue elimination (v2 T1).",
+  "description": "RINA VIDEO shell — custom dark theme (LP black/orange tokens), Theia default blue elimination (v2 T1).",
   "private": true,
   "main": "lib/browser/akari-theme-frontend-module.js",
   "theiaExtensions": [

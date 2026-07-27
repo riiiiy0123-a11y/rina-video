@@ -2,7 +2,7 @@
   "private": true,
   "name": "@akari-video/shell",
   "version": "0.1.0",
-  "description": "AKARI Video shell — Theia Electron app, S-A shell foundation (tabshell v0 contract).",
+  "description": "RINA VIDEO shell — Theia Electron app, S-A shell foundation (tabshell v0 contract).",
   "dependencies": {
     "@theia/core": "1.73.1",
     "@theia/editor": "1.73.1",
@@ -52,7 +52,7 @@
     },
     "frontend": {
       "config": {
-        "applicationName": "AKARI Video",
+        "applicationName": "RINA VIDEO",
         "defaultTheme": "dark",
         "preferences": {
           "security.workspace.trust.enabled": false,
@@ -79,7 +79,7 @@
   },
   "build": {
     "appId": "org.akarivideo.shell",
-    "productName": "AKARI Video",
+    "productName": "RINA VIDEO",
     "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
     "directories": {
       "output": "electron-builder-out",
@@ -146,11 +146,24 @@
       "perMachine": false,
       "runAfterFinish": true,
       "artifactName": "${productName}-Setup-${version}.${ext}",
-      "shortcutName": "AKARI Video"
+      "shortcutName": "RINA VIDEO"
     },
     "linux": {
       "icon": "resources/icons/icon.png",
       "target": "dir"
     }
+  },
+  "allowScripts": {
+    "electron@39.8.7": true,
+    "esbuild@0.24.2": true,
+    "puppeteer@25.1.0": true,
+    "node-pty@1.2.0-beta.12": true,
+    "native-keymap@2.5.0": true,
+    "keytar@7.9.0": true,
+    "drivelist@12.0.2": true,
+    "@parcel/watcher@2.6.0": true,
+    "msgpackr-extract@3.0.4": true,
+    "@theia/ffmpeg@1.73.1": true,
+    "electron-winstaller@5.4.0": true
   }
 }

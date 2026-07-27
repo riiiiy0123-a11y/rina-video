@@ -124,12 +124,12 @@ function channelSuffix(channel: string | undefined): string {
     return channel === 'prerelease' ? '（プレリリース）' : '';
 }
 
-/** ホームバナー本文。「AKARI Video v0.2.0（プレリリース）が利用できます」の形（task.md 指示）。 */
+/** ホームバナー本文。「RINA VIDEO v0.2.0（プレリリース）が利用できます」の形（task.md 指示）。 */
 export function formatHomeBannerText(status: UpdateStatus): string {
     if (!status.available || !status.latestVersion) {
         return '';
     }
-    return `AKARI Video v${status.latestVersion}${channelSuffix(status.channel)}が利用できます`;
+    return `RINA VIDEO v${status.latestVersion}${channelSuffix(status.channel)}が利用できます`;
 }
 
 /** 「今回はスキップ」で dismissed に記録した新しいキャッシュを組み立てる純粋関数（書き込みは呼び出し側の責務）。 */

@@ -1,7 +1,7 @@
 {
   "name": "akari-shell-strip",
   "version": "0.0.1",
-  "description": "AKARI Video shell — activity bar curation (S15) / menu bar curation (S17) / startup failsafe (S18) / branding contribution.",
+  "description": "RINA VIDEO shell — activity bar curation (S15) / menu bar curation (S17) / startup failsafe (S18) / branding contribution.",
   "private": true,
   "main": "lib/browser/akari-shell-strip-frontend-module.js",
   "theiaExtensions": [

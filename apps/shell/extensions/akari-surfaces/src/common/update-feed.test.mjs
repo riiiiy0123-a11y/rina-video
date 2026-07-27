@@ -79,12 +79,12 @@ test('evaluateUpdateStatus: 壊れたフィード（product が無い）は avai
 
 test('formatHomeBannerText: プレリリースの版名が付く（task.md 指示どおりの文言）', () => {
     const text = formatHomeBannerText({ available: true, latestVersion: '0.2.0', channel: 'prerelease' });
-    assert.equal(text, 'AKARI Video v0.2.0（プレリリース）が利用できます');
+    assert.equal(text, 'RINA VIDEO v0.2.0（プレリリース）が利用できます');
 });
 
 test('formatHomeBannerText: stable は版名の注記なし', () => {
     const text = formatHomeBannerText({ available: true, latestVersion: '0.2.0', channel: 'stable' });
-    assert.equal(text, 'AKARI Video v0.2.0が利用できます');
+    assert.equal(text, 'RINA VIDEO v0.2.0が利用できます');
 });
 
 test('formatHomeBannerText: available: false なら空文字（バナー非表示の合図）', () => {

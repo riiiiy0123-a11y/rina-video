@@ -6,7 +6,7 @@ import { AkariDeveloperModeService } from './akari-developer-mode-service';
 import { AkariHomeFlowGate } from './akari-home-flow-gate';
 
 /**
- * AKARI Video shell — S15 動的 activity bar curation。
+ * RINA VIDEO shell — S15 動的 activity bar curation。
  *
  * 契約 (`contract-2026-07-15-tabshell-v0.md` §5-bis S15) が指摘する PoC の穴:
  * 「起動時フィルタ（`onDidInitializeLayout`）のみだと、VS Code 拡張が後から

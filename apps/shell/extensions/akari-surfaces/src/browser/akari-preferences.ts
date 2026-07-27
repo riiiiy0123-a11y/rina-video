@@ -11,7 +11,7 @@ const AKARI_PREFERENCE_SCHEMA: PreferenceSchema = {
             type: 'string',
             enum: ['draft', 'final'],
             default: 'draft',
-            description: 'AKARI Video の書き出し品質ティア'
+            description: 'RINA VIDEO の書き出し品質ティア'
         },
         [AKARI_DEVELOPER_MODE]: {
             type: 'boolean',

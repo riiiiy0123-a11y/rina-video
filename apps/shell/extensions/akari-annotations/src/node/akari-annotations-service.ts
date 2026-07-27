@@ -963,7 +963,7 @@ export class AkariAnnotationsServiceImpl implements AkariAnnotationsService {
             return false;
         }
         await this.runGit(root, [
-            '-c', 'user.name=AKARI Video',
+            '-c', 'user.name=RINA VIDEO',
             '-c', 'user.email=local@akari.video',
             'commit', '-m', message
         ]);

@@ -1,7 +1,7 @@
 {
   "name": "akari-tabs",
   "version": "0.0.1",
-  "description": "AKARI Video shell — akari-tabs extension (Wave 4 skeleton).",
+  "description": "RINA VIDEO shell — akari-tabs extension (Wave 4 skeleton).",
   "private": true,
   "main": "lib/browser/akari-tabs-frontend-module.js",
   "theiaExtensions": [

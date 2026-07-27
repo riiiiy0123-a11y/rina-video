@@ -1,7 +1,7 @@
 {
   "name": "akari-preview",
   "version": "0.0.1",
-  "description": "AKARI Video shell — akari-preview extension (Wave 4 skeleton).",
+  "description": "RINA VIDEO shell — akari-preview extension (Wave 4 skeleton).",
   "private": true,
   "main": "lib/browser/akari-preview-frontend-module.js",
   "theiaExtensions": [

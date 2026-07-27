@@ -32,7 +32,7 @@ const TOKEN = {
  * 全 workbench 色の実値になる（テーマ固有 override に負けない）。
  *
  * dark/light/hcDark/hcLight のすべてに同一の LP 値を設定する
- * （AKARI Video はブランド上ダーク単色構成で、Light/HC への切替は
+ * （RINA VIDEO はブランド上ダーク単色構成で、Light/HC への切替は
  * 想定シナリオ外のため、切替時にも青へ戻さず黒×オレンジを維持する）。
  */
 @injectable()

@@ -1,7 +1,7 @@
 {
   "name": "akari-surfaces",
   "version": "0.0.1",
-  "description": "AKARI Video shell — akari-surfaces extension (Wave 0 skeleton).",
+  "description": "RINA VIDEO shell — akari-surfaces extension (Wave 0 skeleton).",
   "private": true,
   "main": "lib/browser/akari-surfaces-frontend-module.js",
   "theiaExtensions": [
